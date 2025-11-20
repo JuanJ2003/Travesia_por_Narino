@@ -1,0 +1,9 @@
+<div class="card-container">
+  <div class="card" (click)="onCardClick()">
+    <img [src]="lugar.imagen" [alt]="lugar.nombre" class="card-img-top">
+    <div class="card-body">
+      <h5 class="card-title">{{ lugar.nombre }}</h5>
+      <p class="card-text">{{ lugar.descripcion }}</p>
+    </div>
+  </div>
+</div>

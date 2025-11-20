@@ -1,0 +1,72 @@
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm custom-navbar">
+  <div class="container-fluid">
+
+    <!-- Logo y nombre -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="assets/cuy.ico" alt="Logo cuy" class="logo-img me-2">
+      <span class="brand-text">Travesías por <br> Nariño</span>
+    </a>
+
+    <!-- Enlaces de navegación -->
+    <div class="navbar-nav">
+      <a
+        class="nav-link"
+        href="#"
+        [class.active]="activeLink === 'inicio'"
+        (click)="setActive('inicio')">Inicio</a>
+
+      <a
+        class="nav-link"
+        href="#"
+        [class.active]="activeLink === 'caminatas'"
+        (click)="setActive('caminatas')">Travesías</a>
+
+      <a
+        class="nav-link"
+        href="#"
+        [class.active]="activeLink === 'gastronomia'"
+        (click)="setActive('gastronomia')">Gastronomía</a>
+
+      <a
+        class="nav-link"
+        href="#"
+        [class.active]="activeLink === 'sitios'"
+        (click)="setActive('sitios')">Sitios Emblemáticos</a>
+
+      <a
+        class="nav-link"
+        href="#"
+        [class.active]="activeLink === 'aventura'"
+        (click)="setActive('aventura')">Eventos y Festividades</a>
+    </div>
+
+    <!-- 🔸 Buscador y botón de sesión en un mismo contenedor -->
+    <div class="d-flex align-items-center ms-auto search-and-session">
+      <form class="search-form d-flex align-items-center me-2" role="search">
+        <input
+          class="form-control me-2"
+          type="search"
+          placeholder="Buscar..."
+          aria-label="Buscar" />
+        <button class="btn btn-primary" type="submit">Buscar</button>
+      </form>
+
+      <button
+        *ngIf="!isLoggedIn"
+        class="btn btn-success rounded-3 px-4"
+        type="button"
+        (click)="onLoginClick()">
+        Iniciar sesión
+      </button>
+
+      <button
+        *ngIf="isLoggedIn"
+        class="btn btn-danger rounded-3 px-4"
+        type="button"
+        (click)="onLogoutClick()">
+        Cerrar sesión
+      </button>
+    </div>
+
+  </div>
+</nav>

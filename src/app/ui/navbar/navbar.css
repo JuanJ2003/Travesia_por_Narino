@@ -1,0 +1,124 @@
+.custom-navbar {
+  background: linear-gradient(to right, #e5fef8, #edf5f3);
+  padding: 0.1rem 0.1rem;
+}
+
+.logo-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.brand-text {
+  color: #06ae7b;
+  font-weight: 800;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  color: #000000 !important;
+  font-weight: 500;
+  font-size: 1.0rem;
+  margin: 0 0.6rem;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0ddc9e !important;
+}
+
+/* Efecto de subrayado animado */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background-color: #06ae7b;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link.active {
+  color: #06ae7b !important;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* Barra de búsqueda */
+.search-and-session {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem; 
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  margin-right: 0; 
+}
+
+.search-form input {
+  width: 160px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 0.4rem 0.8rem;
+  transition: width 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-form input:focus {
+  width: 220px;
+  outline: none;
+  border-color: #06ae7b;
+  box-shadow: 0 0 6px rgba(6, 174, 123, 0.4);
+}
+
+.search-form .btn-primary {
+  background-color: #06ae7b;
+  border-color: #06ae7b;
+  border-radius: 20px;
+  margin-left: 0.3rem; 
+  padding: 0.4rem 1rem;
+  font-weight: 500;
+}
+
+.search-form .btn-primary:hover {
+  background-color: #049e6f;
+  border-color: #049e6f;
+}
+
+/* Botones de sesión*/
+.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+}

@@ -1,0 +1,133 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f6f9f8;
+}
+
+.login-box {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 900px;
+  max-width: 95%;
+}
+
+.login-left {
+  flex: 1;
+  padding: 60px 50px;
+}
+
+.login-left h2 {
+  font-size: 18px;
+  color: #00a67e;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.login-left h1 {
+  font-size: 32px;
+  color: #006b55;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.login-form label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.login-form input:focus {
+  border-color: #00a67e;
+}
+
+.btn-primary {
+  width: 100%;
+  background: #006b55;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background: #009670;
+}
+
+.signup-text {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.signup-text a {
+  color: #00a67e;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-right {
+  flex: 1;
+  background-color: #f7faf9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-right img {
+  width: 80%;
+  max-width: 300px;
+}
+
+/* ==== ESTILO PARA ENLACES DE TEXTO (Regístrate / Inicia sesión) ==== */
+.signup-text a,
+.signin a {
+  color: #00916e;               /* verde base */
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Línea animada debajo del texto */
+.signup-text a::after,
+.signin a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #00916e;
+  transition: width 0.3s ease;
+}
+
+/* Efecto hover (color + línea + movimiento suave) */
+.signup-text a:hover,
+.signin a:hover {
+  color: #007858;
+  transform: translateY(-1px);
+}
+
+.signup-text a:hover::after,
+.signin a:hover::after {
+  width: 100%;
+}

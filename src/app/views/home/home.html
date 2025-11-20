@@ -1,0 +1,26 @@
+<app-navbar></app-navbar>
+
+<div class="container-fluid">
+  <!-- Welcome Section -->
+  <div class="welcome-container">
+    <h1 class="welcome-title">Bienvenidos a Nariño</h1>
+    <p class="welcome-description">
+      Descubre Nariño, una tierra de paisajes mágicos y cultura vibrante.
+      Aquí se levanta el imponente Santuario de Las Lajas, se respira paz en
+      la Laguna de La Cocha
+      y se vive la alegría del Carnaval de Negros y Blancos.
+      Nariño es volcanes, gastronomía, tradición y sonrisas que siempre nos
+      reciben con los brazos abiertos.
+      ¡Es un destino que inspira, emociona y nos llena de orgullo!
+    </p>
+  </div>
+
+  <!-- Image Grid -->
+  <div class="image-grid">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6" *ngFor="let lugar of lugares">
+        <app-card [lugar]="lugar"></app-card>
+      </div>
+    </div>
+  </div>
+</div>

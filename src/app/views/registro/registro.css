@@ -1,0 +1,159 @@
+/* === Contenedor principal === */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f6f9f8;
+  padding: 40px;
+  gap: 60px; /* separación entre el formulario y la imagen */
+}
+
+/* === Caja del formulario === */
+.form-box {
+  background: #fff;
+  border-radius: 20px;
+  padding: 50px 60px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 420px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* === Títulos === */
+.form-box h1 {
+  color: #006b55;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.form-box p {
+  color: #00a67e;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* === Grupos de campos === */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  padding: 10px 12px; /* más compacto */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #00a67e;
+  box-shadow: 0 0 4px rgba(0, 166, 126, 0.2);
+}
+
+/* === Botón === */
+.btn {
+  width: 100%;
+  background: #006b55;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #009670;
+}
+
+/* === Texto inferior === */
+.signin {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #444;
+}
+
+.signin a {
+  color: #00a67e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* === Imagen lateral === */
+.image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-box img {
+  max-width: 280px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* === Responsivo === */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column-reverse;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .form-box {
+    padding: 40px;
+    max-width: 100%;
+  }
+
+  .image-box img {
+    max-width: 220px;
+  }
+}
+
+/* ==== ESTILO PARA ENLACES DE TEXTO (Regístrate / Inicia sesión) ==== */
+.signup-text a,
+.signin a {
+  color: #00916e;               /* verde base */
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Línea animada debajo del texto */
+.signup-text a::after,
+.signin a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #00916e;
+  transition: width 0.3s ease;
+}
+
+/* Efecto hover (color + línea + movimiento suave) */
+.signup-text a:hover,
+.signin a:hover {
+  color: #007858;
+  transform: translateY(-1px);
+}
+
+.signup-text a:hover::after,
+.signin a:hover::after {
+  width: 100%;
+}
